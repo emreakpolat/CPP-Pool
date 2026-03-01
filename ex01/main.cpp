@@ -28,9 +28,7 @@ int main(int argc, char **argv)
         if (command == "ADD")
             list.addContact();
         if (command == "SEARCH")
-        {
             list.searchContact();
-        }
         if (command == "EXIT")
         {
             std::cout << "Exiting PhoneBook. All contacts are lost forever..." << std::endl;

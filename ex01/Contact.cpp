@@ -15,6 +15,13 @@ Contact::~Contact(){
 }
 
 void Contact::init(void){
+
+    _firstName = "";
+    _lastName = "";
+    _nickName = "";
+    _phoneNumber = "";
+    _darkestSecret = "";
+
     while (_firstName.empty())
     {
         std::cout << "First Name: ";
@@ -57,7 +64,6 @@ void Contact::init(void){
         std::getline(std::cin, _darkestSecret);
     }
 }
-
 
 void Contact::view(int index) const {
     std::cout << "|" << std::setw(10) << index;
